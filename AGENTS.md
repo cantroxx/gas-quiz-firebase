@@ -64,6 +64,6 @@
 - 보안 규칙: `firestore.rules`; 인덱스: `firestore.indexes.json`
 - 운영 Firestore·Storage 데이터를 직접 수정하지 않는다.
 - 보안 규칙이나 학생 데이터에 영향을 주는 변경은 영향과 검증 방법을 먼저 설명하고 사용자 확인 후 진행한다.
-- 요청 없는 `firebase deploy`, `git commit`, `git push`를 하지 않는다.
+- 요청 없는 `firebase deploy`를 하지 않는다. `git commit`·`git push`는 작업 끝에 사용자 확인 후 진행한다(시작 전에는 `git pull`).
 - 배포본과 로컬이 다르면 배포부터 하지 말고 차이의 출처를 설명한다.
 - `../economy`는 학급경제 모듈의 독립 설계·프로토타입이며, 현재 퀴즈타운 구현과 혼동하지 않는다.
